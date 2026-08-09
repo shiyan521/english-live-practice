@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Live Practice"
+  short_description: "Live English practice and review"
+  default_prompt: "Use $english-live-practice to run an English-first conversation, give post-speech corrections, and maintain a low-pressure phrase bank."
